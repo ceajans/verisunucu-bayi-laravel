@@ -1,0 +1,56 @@
+{
+    "name": "ceajans/verisunucu-bayi-laravel",
+    "description": "Verisunucu.net Bayi API — Laravel 8–12 paketi: facade, test komutu, webhook ara katmanı (beta)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "verisunucu",
+        "reseller",
+        "bayi",
+        "whmcs",
+        "diyovm",
+        "game-server",
+        "vds",
+        "hosting",
+        "api-client"
+    ],
+    "homepage": "https://github.com/ceajans/verisunucu-bayi-laravel",
+    "authors": [
+        {
+            "name": "Çetin Kurt (CEAjans)",
+            "homepage": "https://cea.net.tr",
+            "role": "Geliştirici"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ceajans/verisunucu-bayi-laravel/issues",
+        "source": "https://github.com/ceajans/verisunucu-bayi-laravel",
+        "docs": "https://github.com/ceajans/verisunucu-bayi-entegrasyon/blob/main/docs/API.md"
+    },
+    "require": {
+        "php": ">=7.3",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "illuminate/console": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "illuminate/http": "^8.0|^9.0|^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Verisunucu\\Bayi\\": "src/"
+        }
+    },
+    "replace": {
+        "ceajans/verisunucu-bayi-php": "self.version"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Verisunucu\\Bayi\\Laravel\\BayiServisSaglayici"
+            ],
+            "aliases": {
+                "VerisunucuBayi": "Verisunucu\\Bayi\\Laravel\\VerisunucuBayi"
+            }
+        }
+    }
+}
